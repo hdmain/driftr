@@ -1,0 +1,1 @@
+{ "version": "0.0.1", "configurations": [ { "name": "driftr-web", "runtimeExecutable": "Web/.obj/devserver.exe", "runtimeArgs": ["-port=7790", "-webdir=Server/site"], "port": 7790 } ] }

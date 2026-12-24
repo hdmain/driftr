@@ -1,0 +1,23 @@
+# Made by Unreal
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Content/Collections/
+Content/Developers/
+.vs/
+*.sln
+*.slnx
+
+# Made by Scripts/BuildWeb.sh
+Server/site/
+Web/.obj/
+Web/.tools/
+__pycache__/
+
+# Made by go build
+Server/driftrserver
+Server/*.exe
+
+.claude/settings.local.json

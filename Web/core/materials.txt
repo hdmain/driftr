@@ -1,0 +1,111 @@
+# material pass(opaque|trans|sky) flags(two-sided = 2, casts no shadow = n), then its parameters: name default...   One number is a scalar, four a colour
+Surface opaque -
+ Tint 1 1 1 1
+ Grain .6
+ RandomTint .3
+ Emis 6
+ Rough .8
+ Own -1
+ Metal 0
+ Spec .45
+Paint opaque -
+ C1 .8 .05 .1 1
+ C2 .02 .02 .03 1
+ Pearl .2 .4 1 1
+ PearlAmt 0
+ Pattern 0
+ Rough .4
+ Metal .15
+ Own 0
+PaintMatte opaque -
+ C1 .8 .05 .1 1
+ C2 .02 .02 .03 1
+ Pearl .2 .4 1 1
+ PearlAmt 0
+ Pattern 0
+ Rough .4
+ Metal .15
+ Own 0
+Road opaque -
+ Lot 0 0 40 30
+ Mode 0
+ Half 4.2
+ Pitch 88
+ Wet 0
+ Spec .5
+Building opaque -
+ ColA .15 .155 .17 1
+ ColB .30 .27 .245 1
+ Glass .035 .045 .06 1
+ Lit .42
+ Emis 2.2
+Foliage opaque 2
+ Rough .85
+ Spec .2
+Glass opaque -
+ Sky .5 .7 .9 1
+ Rough .03
+ Spec .9
+GlassClear trans n
+ Sky .5 .7 .9 1
+ Own 0
+ Rough .03
+ Spec .9
+Mirror opaque n
+ Gain 1
+Unlit opaque 2
+ Tint 1 1 1 1
+ Glow 1
+ Flicker 0
+Sign opaque 2n
+ Glow 3
+ Flick 1
+Glow trans 2n
+ Tint 1 1 1 1
+ Glow 1
+Petal trans 2n
+ Tint 1 1 1 1
+ Alpha .85
+Rain trans 2n
+ S0 0 0 0 0
+ S1 0 0 0 0
+ S2 0 0 0 0
+ Vel 0 0 -1100 0
+ Tint .6 .7 .8 1
+ Px .0011
+ Shut .05
+ Alpha .5
+RimBlur opaque -
+ Tint 1 1 1 1
+ Fade 1
+ Rough .4
+ Metal .5
+Skid trans 2n
+Track opaque 2n
+ Rough .6
+ Spec .3
+Smoke trans n
+ Sun .3 .3 .8 1
+ Light 1 1 1 1
+ Shade .5 .5 .7 1
+Sky sky 2n
+ Horizon 1 .5 .3 1
+ Mid .7 .3 .5 1
+ Zenith .1 .1 .35 1
+ Sun 1 0 .1 1
+ SunCol 1 .6 .3 1
+ CloudCol 1 .8 .7 1
+ CloudShade .5 .3 .5 1
+ SunSize .07
+ Halo 1
+ Stars 0
+ Cover .55
+ Bright 1
+Water opaque -
+ Deep .02 .05 .14 1
+ Rough .10
+Wolf opaque n
+ Prisms 64
+ Glow 0
+ Rough .18
+ Spec .8

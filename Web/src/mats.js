@@ -1,0 +1,25 @@
+// Made by core/gen.py from core/materials.txt
+export const matVec4s = 9;
+export const mats = [
+  { name: "Surface", kind: 0, two: false, n: 3, defs: `#define mTint P[0]\n#define mGrain P[1].x\n#define mRandomTint P[1].y\n#define mEmis P[1].z\n#define mRough P[1].w\n#define mOwn P[2].x\n#define mMetal P[2].y\n#define mSpec P[2].z\n` },
+  { name: "Paint", kind: 0, two: false, n: 5, defs: `#define mC1 P[0]\n#define mC2 P[1]\n#define mPearl P[2]\n#define mPearlAmt P[3].x\n#define mPattern P[3].y\n#define mRough P[3].z\n#define mMetal P[3].w\n#define mOwn P[4].x\n` },
+  { name: "PaintMatte", kind: 0, two: false, n: 5, defs: `#define mC1 P[0]\n#define mC2 P[1]\n#define mPearl P[2]\n#define mPearlAmt P[3].x\n#define mPattern P[3].y\n#define mRough P[3].z\n#define mMetal P[3].w\n#define mOwn P[4].x\n` },
+  { name: "Road", kind: 0, two: false, n: 3, defs: `#define mLot P[0]\n#define mMode P[1].x\n#define mHalf P[1].y\n#define mPitch P[1].z\n#define mWet P[1].w\n#define mSpec P[2].x\n` },
+  { name: "Building", kind: 0, two: false, n: 4, defs: `#define mColA P[0]\n#define mColB P[1]\n#define mGlass P[2]\n#define mLit P[3].x\n#define mEmis P[3].y\n` },
+  { name: "Foliage", kind: 0, two: true, n: 1, defs: `#define mRough P[0].x\n#define mSpec P[0].y\n` },
+  { name: "Glass", kind: 0, two: false, n: 2, defs: `#define mSky P[0]\n#define mRough P[1].x\n#define mSpec P[1].y\n` },
+  { name: "GlassClear", kind: 1, two: false, n: 2, defs: `#define mSky P[0]\n#define mOwn P[1].x\n#define mRough P[1].y\n#define mSpec P[1].z\n` },
+  { name: "Mirror", kind: 0, two: false, n: 1, defs: `#define mGain P[0].x\n` },
+  { name: "Unlit", kind: 0, two: true, n: 2, defs: `#define mTint P[0]\n#define mGlow P[1].x\n#define mFlicker P[1].y\n` },
+  { name: "Sign", kind: 0, two: true, n: 1, defs: `#define mGlow P[0].x\n#define mFlick P[0].y\n` },
+  { name: "Glow", kind: 1, two: true, n: 2, defs: `#define mTint P[0]\n#define mGlow P[1].x\n` },
+  { name: "Petal", kind: 1, two: true, n: 2, defs: `#define mTint P[0]\n#define mAlpha P[1].x\n` },
+  { name: "Rain", kind: 1, two: true, n: 6, defs: `#define mS0 P[0]\n#define mS1 P[1]\n#define mS2 P[2]\n#define mVel P[3]\n#define mTint P[4]\n#define mPx P[5].x\n#define mShut P[5].y\n#define mAlpha P[5].z\n` },
+  { name: "RimBlur", kind: 0, two: false, n: 2, defs: `#define mTint P[0]\n#define mFade P[1].x\n#define mRough P[1].y\n#define mMetal P[1].z\n` },
+  { name: "Skid", kind: 1, two: true, n: 0, defs: `` },
+  { name: "Track", kind: 0, two: true, n: 1, defs: `#define mRough P[0].x\n#define mSpec P[0].y\n` },
+  { name: "Smoke", kind: 1, two: false, n: 3, defs: `#define mSun P[0]\n#define mLight P[1]\n#define mShade P[2]\n` },
+  { name: "Sky", kind: 2, two: true, n: 9, defs: `#define mHorizon P[0]\n#define mMid P[1]\n#define mZenith P[2]\n#define mSun P[3]\n#define mSunCol P[4]\n#define mCloudCol P[5]\n#define mCloudShade P[6]\n#define mSunSize P[7].x\n#define mHalo P[7].y\n#define mStars P[7].z\n#define mCover P[7].w\n#define mBright P[8].x\n` },
+  { name: "Water", kind: 0, two: false, n: 2, defs: `#define mDeep P[0]\n#define mRough P[1].x\n` },
+  { name: "Wolf", kind: 0, two: false, n: 1, defs: `#define mPrisms P[0].x\n#define mGlow P[0].y\n#define mRough P[0].z\n#define mSpec P[0].w\n` },
+];

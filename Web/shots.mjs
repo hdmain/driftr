@@ -1,0 +1,3 @@
+// Takes pictures from the page for comparing with the game: POST /name -> .obj/shots/name
+import http from 'http'; import fs from 'fs'; import path from 'path'; const dir = new URL('.obj/shots/', import.meta.url); fs.mkdirSync(dir, { recursive: true });
+http.createServer((q, r) => { r.setHeader('Access-Control-Allow-Origin', 'http://localhost:7790'); const b = []; q.on('data', d => b.push(d)); q.on('end', () => { if (q.method === 'POST') fs.writeFileSync(new URL(path.basename(decodeURIComponent(q.url)).replace(/[^\w.-]/g, '_'), dir), Buffer.concat(b)); r.end('ok'); }); }).listen(7791, '127.0.0.1');

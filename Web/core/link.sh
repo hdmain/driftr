@@ -1,0 +1,2 @@
+cd "$(dirname "$0")"; export ZIG_GLOBAL_CACHE_DIR="$(cd ..; pwd -W)/.tools/cache" ZIG_LOCAL_CACHE_DIR="$(cd ..; pwd -W)/.tools/cache"
+rm -f ../.obj/driftr.wasm; ../.tools/ziglang/zig.exe c++ -target wasm32-wasi -mexec-model=reactor -O2 -s -Wl,--export-memory,-z,stack-size=4194304,--initial-memory=134217728,--max-memory=2147483648 ../.obj/*.o -o ../.obj/driftr.wasm 2>&1 | head -30; ls -la ../.obj/driftr.wasm

@@ -1,0 +1,9 @@
+@echo off
+setlocal
+for /f "usebackq delims=" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -property installationPath`) do set VS=%%i
+call "%VS%\VC\Auxiliary\Build\vcvars64.bat" >nul 2>&1
+set OUT=%~dp0..\Intermediate\TurnTest
+set SRC=%~dp0..\Source\Driftr
+if not exist "%OUT%" mkdir "%OUT%"
+cl /nologo /utf-8 /std:c++20 /O2 /EHsc /MP /I "%SRC%" /Fo"%OUT%\\" /Fe"%OUT%\turn_test.exe" "%~dp0turn_test.cpp" "%SRC%\Sim\DriftSim.cpp" "%SRC%\Sim\Catalogue.cpp" "%SRC%\Sim\Course.cpp" >"%OUT%\build.log" || (type "%OUT%\build.log" & exit /b 1)
+"%OUT%\turn_test.exe"
